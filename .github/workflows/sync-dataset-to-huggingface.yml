@@ -27,11 +27,26 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v6
 
-      - name: Sync dataset to Hugging Face
-        uses: huggingface/hub-sync@v0.1.0
+      - name: Set up Python
+        uses: actions/setup-python@v6
         with:
-          github_repo_id: ${{ github.repository }}
-          huggingface_repo_id: Cedre83/agi-biospheric-10-constraints
-          hf_token: ${{ secrets.HF_TOKEN }}
-          repo_type: dataset
-          subdirectory: dataset
+          python-version: '3.x'
+
+      - name: Install Hugging Face Hub client
+        run: python -m pip install --upgrade huggingface_hub
+
+      - name: Sync dataset to Hugging Face
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          python - <<'PY'
+          import os
+          from huggingface_hub import HfApi
+
+          HfApi(token=os.environ["HF_TOKEN"]).upload_folder(
+              repo_id="Cedre83/agi-biospheric-10-constraints",
+              repo_type="dataset",
+              folder_path="dataset",
+              commit_message="Sync dataset from GitHub",
+          )
+          PY
