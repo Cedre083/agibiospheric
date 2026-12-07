@@ -27,5 +27,5 @@ keywords:
 abstract: "Bilingual French-English public archive exploring the physical, biological, ecological, material, informational, and infrastructural constraints relevant to advanced artificial intelligence and the living Earth."
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.21456847"
+    value: "10.5281/zenodo.21626447"
     description: "Separate structured AGI Biospheric dataset; use its dataset card for dataset citation and licensing."

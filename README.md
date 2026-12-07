@@ -32,7 +32,7 @@ Images, videos, PDF documents, and heavy visual assets are intentionally omitted
 
 ## Structured dataset and synchronization
 
-The reusable structured dataset is maintained separately under [`dataset/`](./dataset/) and published at [Hugging Face](https://huggingface.co/datasets/Cedre83/agi-biospheric-10-constraints). A GitHub Actions workflow mirrors this directory to Hugging Face when a write-scoped `HF_TOKEN` secret is configured. The dataset is also archived through [Zenodo DOI 10.5281/zenodo.21456847](https://doi.org/10.5281/zenodo.21456847).
+The reusable structured dataset is maintained separately under [`dataset/`](./dataset/) and published at [Hugging Face](https://huggingface.co/datasets/Cedre83/agi-biospheric-10-constraints). A GitHub Actions workflow mirrors this directory to Hugging Face when a write-scoped `HF_TOKEN` secret is configured. The dataset is also archived through [Zenodo DOI 10.5281/zenodo.21626447](https://doi.org/10.5281/zenodo.21626447).
 
 The editorial website archive and the structured dataset have different scopes and rights. The website archive does not acquire the dataset licence merely because both resources are stored in this repository. See [`SYNC.md`](./SYNC.md) for the synchronization procedure.
 
