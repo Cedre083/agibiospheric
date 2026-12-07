@@ -8,8 +8,12 @@ The project is published by **Association Terre « sacrée »**, a French non-pr
 - **English version:** <https://www.agibiospheric.net/en/>
 - **Public GitHub repository:** <https://github.com/Cedre083/agibiospheric>
 - **Open dataset:** <https://huggingface.co/datasets/Cedre83/agi-biospheric-10-constraints>
-- **Dataset DOI:** <https://doi.org/10.5281/zenodo.21456847>
+- **Dataset DOI:** <https://doi.org/10.5281/zenodo.21626447>
 - **Publication directors:** Cédric Mercier and Michel G. Walter
+
+## Production context
+
+This is an independent documentary and scientific-mediation project. Cédric Mercier is an autodidact without current university, laboratory, or other academic institutional affiliation. The project is carried by Association Terre « sacrée », of which he is president. It is not the result of a thesis, academic research contract, university funding, or laboratory affiliation.
 
 ## Repository contents
 
