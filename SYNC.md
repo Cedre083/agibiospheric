@@ -18,7 +18,7 @@ Le token doit disposer du droit d’écriture sur `Cedre83/agi-biospheric-10-con
 
 ## Zenodo
 
-Zenodo doit être relié au dépôt GitHub public `Cedre083/agibiospheric`. Une nouvelle release GitHub, telle que `v2026.09.21`, est alors archivée comme une version distincte et reçoit un DOI versionné. Le DOI du dataset structuré `10.5281/zenodo.21456847` reste séparé du DOI de l’archive éditoriale.
+Zenodo doit être relié au dépôt GitHub public `Cedre083/agibiospheric`. Une nouvelle release GitHub, telle que `v2026.09.21`, est alors archivée comme une version distincte et reçoit un DOI versionné. Le DOI du dataset structuré `10.5281/zenodo.21626447` reste séparé du DOI de l’archive éditoriale.
 
 ## Contrôle avant publication
 

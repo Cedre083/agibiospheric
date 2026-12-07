@@ -66,9 +66,9 @@ This V1.2.1 dataset does **not yet contain the future 100-constraint corpus** en
 
 ---
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21456847.svg)](https://doi.org/10.5281/zenodo.21456847)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21626447.svg)](https://doi.org/10.5281/zenodo.21626447)
 
-**Cite this dataset:** Mercier, C. & Walter, M. (2026). *AGI-Biospheric 10 Constraints Dataset (ABI-001–ABI-010)*. Zenodo. https://doi.org/10.5281/zenodo.21456847
+**Cite this dataset:** Mercier, C. & Walter, M. (2026). *AGI-Biospheric 10 Constraints Dataset (ABI-001–ABI-010)*. Zenodo. https://doi.org/10.5281/zenodo.21626447
 
 ---
 
